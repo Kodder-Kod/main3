@@ -6,7 +6,7 @@ export default function Home() {
       {/* LOGO */}
     
       {/* CARD */}
-      <div className="bg-white shadow-lg rounded-2xl p-8 max-w-md text-center border-t-8 border-[#0056A6]">
+      <div className="bg-white shadow-2xl rounded-2xl p-8 max-w-md text-center border-t-8 border-[#0056A6]">
         
         {/* IMAGE */}
         <Image
@@ -26,14 +26,14 @@ export default function Home() {
         <p className="text-gray-600 text-lg mb-6">
           We are currently updating our system to serve you better.
           <br />
-          Please check back shortly.
+          Please check back shortly
         </p>
 
         {/* BRAND COLORS BAR */}
         <div className="flex gap-2 justify-center mt-4">
-          <div className="w-6 h-2 rounded bg-[#0056A6]"></div>
-          <div className="w-6 h-2 rounded bg-[#FF7F00]"></div>
-          <div className="w-6 h-2 rounded bg-[#ffffff] border"></div>
+          <div className="w-7 h-2 rounded bg-[#0056A6]"></div>
+          <div className="w-7 h-2 rounded bg-[#FF7F00]"></div>
+          <div className="w-7 h-2 rounded bg-[#ffffff] border"></div>
         </div>
       </div>
 
